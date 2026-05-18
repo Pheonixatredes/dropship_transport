@@ -1,0 +1,12 @@
+{
+  "id": "dropship_transport:earth",
+  "display_name": "Earth",
+  "system": "dropship_transport:sol",
+  "type": "planet",
+  "parent": null,
+  "dimension": "minecraft:overworld",
+  "local_space_dimension": "dropship_transport:earth_local_space",
+  "orbit_distance": 100,
+  "can_land": true,
+  "status": "visitable"
+}

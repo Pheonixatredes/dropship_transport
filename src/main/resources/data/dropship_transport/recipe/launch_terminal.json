@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SCS",
+    "IGI",
+    "SRS"
+  ],
+  "key": {
+    "S": { "item": "avp_human:steel_ingot" },
+    "C": { "item": "avp_human:integrated_circuit" },
+    "I": { "item": "avp_human:steel_plating" },
+    "G": { "item": "avp_human:redstone_generator" },
+    "R": { "item": "avp_human:redstone_crystal" }
+  },
+  "result": {
+    "id": "dropship_transport:launch_terminal",
+    "count": 1
+  }
+}

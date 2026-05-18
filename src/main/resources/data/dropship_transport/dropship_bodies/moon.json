@@ -1,0 +1,13 @@
+{
+  "id": "dropship_transport:moon",
+  "display_name": "Moon",
+  "system": "dropship_transport:sol",
+  "type": "moon",
+  "parent": "dropship_transport:earth",
+  "dimension": "stellaris:moon",
+  "local_space_dimension": "dropship_transport:moon_local_space",
+  "orbit_distance": 101,
+  "can_land": true,
+  "status": "visitable",
+  "required_mods": ["stellaris"]
+}

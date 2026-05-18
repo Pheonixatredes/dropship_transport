@@ -1,0 +1,13 @@
+{
+  "id": "dropship_transport:mars",
+  "display_name": "Mars",
+  "system": "dropship_transport:sol",
+  "type": "planet",
+  "parent": null,
+  "dimension": "stellaris:mars",
+  "local_space_dimension": "dropship_transport:mars_local_space",
+  "orbit_distance": 220,
+  "can_land": true,
+  "status": "visitable",
+  "required_mods": ["stellaris"]
+}

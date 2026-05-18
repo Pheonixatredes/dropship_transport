@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SRS",
+    "BCB",
+    "SIS"
+  ],
+  "key": {
+    "S": { "item": "avp_human:steel_ingot" },
+    "R": { "item": "avp_human:redstone_crystal" },
+    "B": { "item": "avp_human:battery_pack" },
+    "C": { "item": "avp_human:integrated_circuit" },
+    "I": { "item": "minecraft:iron_block" }
+  },
+  "result": {
+    "id": "avp_human:redstone_generator",
+    "count": 1
+  }
+}

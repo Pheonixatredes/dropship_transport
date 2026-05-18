@@ -1,0 +1,1773 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.terminal_off": {
+      "loop": true,
+      "bones": {
+        "gDishBase": {
+          "position": {
+            "vector": [
+              0,
+              -7.2,
+              0
+            ]
+          }
+        },
+        "gDishPoleTop": {
+          "position": {
+            "vector": [
+              0,
+              -4,
+              0
+            ]
+          }
+        },
+        "gAntenna1": {
+          "position": {
+            "vector": [
+              0,
+              -3,
+              0
+            ]
+          }
+        },
+        "gAntPoleMid": {
+          "position": {
+            "vector": [
+              0,
+              -6,
+              0
+            ]
+          }
+        },
+        "gAntPoleTop": {
+          "position": {
+            "vector": [
+              0,
+              -4.6,
+              0
+            ]
+          }
+        },
+        "gAntenna2": {
+          "position": {
+            "vector": [
+              0,
+              -3,
+              0
+            ]
+          }
+        },
+        "gAntPoleMid2": {
+          "position": {
+            "vector": [
+              0,
+              -6,
+              0
+            ]
+          }
+        },
+        "gAntPoleTop2": {
+          "position": {
+            "vector": [
+              0,
+              -4.6,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.terminal_activate": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 1.5,
+      "bones": {
+        "gDishTop": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -90,
+                -90,
+                -90
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                -90,
+                -90,
+                -90
+              ]
+            },
+            "1.25": {
+              "vector": [
+                -90,
+                -25,
+                -90
+              ]
+            }
+          },
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                1,
+                0.5
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                1,
+                0.5
+              ]
+            }
+          }
+        },
+        "gDishPlates": {
+          "rotation": {
+            "0.3333": {
+              "vector": [
+                0,
+                0,
+                57.5
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                2.5
+              ]
+            },
+            "1.375": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "position": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gConsole": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.375": {
+              "vector": [
+                0,
+                90,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate1": {
+          "rotation": {
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate2": {
+          "rotation": {
+            "0.5833": {
+              "vector": [
+                45,
+                0,
+                0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate3": {
+          "rotation": {
+            "0.5833": {
+              "vector": [
+                87.5,
+                0,
+                0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate4": {
+          "rotation": {
+            "0.5833": {
+              "vector": [
+                135,
+                0,
+                0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate5": {
+          "rotation": {
+            "0.5833": {
+              "vector": [
+                177.5,
+                0,
+                0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate6": {
+          "rotation": {
+            "0.5833": {
+              "vector": [
+                222.5,
+                0,
+                0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate7": {
+          "rotation": {
+            "0.5833": {
+              "vector": [
+                267.5,
+                0,
+                0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate8": {
+          "rotation": {
+            "0.5833": {
+              "vector": [
+                312.5,
+                0,
+                0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke1": {
+          "rotation": {
+            "0.3333": {
+              "vector": [
+                0,
+                0,
+                55
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke2": {
+          "rotation": {
+            "0.3333": {
+              "vector": [
+                0,
+                0,
+                55
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke3": {
+          "rotation": {
+            "0.3333": {
+              "vector": [
+                45,
+                0,
+                0
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke4": {
+          "rotation": {
+            "0.3333": {
+              "vector": [
+                45,
+                0,
+                0
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke5": {
+          "rotation": {
+            "0.3333": {
+              "vector": [
+                45,
+                0,
+                0
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke6": {
+          "rotation": {
+            "0.3333": {
+              "vector": [
+                -45,
+                0,
+                0
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke7": {
+          "rotation": {
+            "0.3333": {
+              "vector": [
+                -45,
+                0,
+                0
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke8": {
+          "rotation": {
+            "0.3333": {
+              "vector": [
+                -45,
+                0,
+                0
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishBase": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                -8,
+                0
+              ]
+            },
+            "0.3333": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPoleTop": {
+          "position": {
+            "0.3333": {
+              "vector": [
+                0,
+                -5,
+                0
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gAntenna1": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                -3,
+                0
+              ]
+            },
+            "0.3333": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gAntPoleMid": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                -6,
+                0
+              ]
+            },
+            "0.3333": {
+              "vector": [
+                0,
+                -6,
+                0
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gAntPoleTop": {
+          "position": {
+            "0.5833": {
+              "vector": [
+                0,
+                -4.6,
+                0
+              ]
+            },
+            "0.8333": {
+              "vector": [
+                0,
+                0.4,
+                0
+              ]
+            }
+          }
+        },
+        "gAntenna2": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                -3,
+                0
+              ]
+            },
+            "0.3333": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gAntPoleMid2": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                -6,
+                0
+              ]
+            },
+            "0.3333": {
+              "vector": [
+                0,
+                -6,
+                0
+              ]
+            },
+            "0.5833": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gAntPoleTop2": {
+          "position": {
+            "0.5833": {
+              "vector": [
+                0,
+                -4.6,
+                0
+              ]
+            },
+            "0.8333": {
+              "vector": [
+                0,
+                0.4,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.0": {
+          "effect": "console_mix"
+        }
+      }
+    },
+    "animation.terminal_deactivate": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 1.5,
+      "bones": {
+        "gDishTop": {
+          "rotation": {
+            "0.25": {
+              "vector": [
+                -90,
+                -25,
+                -90
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                -90,
+                -90,
+                -90
+              ]
+            },
+            "1.5": {
+              "vector": [
+                -90,
+                -90,
+                -90
+              ]
+            }
+          },
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                1,
+                0.5
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                0,
+                1,
+                0.5
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                1,
+                0.5
+              ]
+            }
+          }
+        },
+        "gDishPlates": {
+          "rotation": {
+            "0.125": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                2.5
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                0,
+                0,
+                57.5
+              ]
+            }
+          },
+          "position": {
+            "0.125": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gConsole": {
+          "rotation": {
+            "0.125": {
+              "vector": [
+                0,
+                90,
+                0
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate1": {
+          "rotation": {
+            "0.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate2": {
+          "rotation": {
+            "0.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                45,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate3": {
+          "rotation": {
+            "0.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                87.5,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate4": {
+          "rotation": {
+            "0.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                135,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate5": {
+          "rotation": {
+            "0.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                177.5,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate6": {
+          "rotation": {
+            "0.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                222.5,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate7": {
+          "rotation": {
+            "0.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                267.5,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPlate8": {
+          "rotation": {
+            "0.25": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                312.5,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke1": {
+          "rotation": {
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                0,
+                0,
+                55
+              ]
+            }
+          }
+        },
+        "gDishSpoke2": {
+          "rotation": {
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                0,
+                0,
+                55
+              ]
+            }
+          }
+        },
+        "gDishSpoke3": {
+          "rotation": {
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                45,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke4": {
+          "rotation": {
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                45,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke5": {
+          "rotation": {
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                45,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke6": {
+          "rotation": {
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                -45,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke7": {
+          "rotation": {
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                -45,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishSpoke8": {
+          "rotation": {
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                -45,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishBase": {
+          "position": {
+            "1.1667": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                -8,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPoleTop": {
+          "position": {
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                0,
+                -5,
+                0
+              ]
+            }
+          }
+        },
+        "gAntenna1": {
+          "position": {
+            "1.1667": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                -3,
+                0
+              ]
+            }
+          }
+        },
+        "gAntPoleMid": {
+          "position": {
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                0,
+                -6,
+                0
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                -6,
+                0
+              ]
+            }
+          }
+        },
+        "gAntPoleTop": {
+          "position": {
+            "0.6667": {
+              "vector": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                0,
+                -4.6,
+                0
+              ]
+            }
+          }
+        },
+        "gAntenna2": {
+          "position": {
+            "1.1667": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                -3,
+                0
+              ]
+            }
+          }
+        },
+        "gAntPoleMid2": {
+          "position": {
+            "0.9167": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "1.1667": {
+              "vector": [
+                0,
+                -6,
+                0
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                -6,
+                0
+              ]
+            }
+          }
+        },
+        "gAntPoleTop2": {
+          "position": {
+            "0.6667": {
+              "vector": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            "0.9167": {
+              "vector": [
+                0,
+                -4.6,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.0": {
+          "effect": "console_mix_reverse"
+        }
+      }
+    },
+    "animation.terminal_ready": {
+      "loop": true,
+      "bones": {
+        "gDishTop": {
+          "rotation": {
+            "vector": [
+              -90,
+              -25,
+              -90
+            ]
+          },
+          "position": {
+            "vector": [
+              0,
+              1,
+              0.5
+            ]
+          }
+        },
+        "gDishPlates": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          },
+          "position": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gConsole": {
+          "rotation": {
+            "vector": [
+              0,
+              90,
+              0
+            ]
+          }
+        },
+        "gDishPlate1": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate2": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate3": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate4": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate5": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate6": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate7": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate8": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke1": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke2": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke3": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke4": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke5": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke6": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke7": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke8": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishBase": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPoleTop": {
+          "position": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gAntenna1": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gAntenna2": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.terminal_working": {
+      "loop": true,
+      "animation_length": 3,
+      "bones": {
+        "gDishTop": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -90,
+                -25,
+                -90
+              ]
+            },
+            "0.75": {
+              "vector": [
+                -90,
+                -55,
+                -90
+              ]
+            },
+            "1.5": {
+              "vector": [
+                -90,
+                -72.5,
+                -90
+              ]
+            },
+            "2.25": {
+              "vector": [
+                -90,
+                -55,
+                -90
+              ]
+            },
+            "3.0": {
+              "vector": [
+                -90,
+                -25,
+                -90
+              ]
+            }
+          },
+          "position": {
+            "vector": [
+              0,
+              1,
+              0.5
+            ]
+          }
+        },
+        "gDishPlates": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          },
+          "position": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gConsole": {
+          "rotation": {
+            "vector": [
+              0,
+              90,
+              0
+            ]
+          }
+        },
+        "gDishPlate1": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate2": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate3": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate4": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate5": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate6": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate7": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishPlate8": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke1": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke2": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke3": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke4": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke5": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke6": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke7": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishSpoke8": {
+          "rotation": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gDishBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.75": {
+              "vector": [
+                0,
+                70,
+                0
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "2.25": {
+              "vector": [
+                0,
+                -70,
+                0
+              ]
+            },
+            "3.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gDishPoleTop": {
+          "position": {
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "gAntenna1": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.75": {
+              "vector": [
+                0,
+                0,
+                -15
+              ]
+            },
+            "1.5": {
+              "vector": [
+                -14.51082,
+                -3.84097,
+                -14.51082
+              ]
+            },
+            "2.25": {
+              "vector": [
+                14.57565,
+                3.74271,
+                -14.09475
+              ]
+            },
+            "3.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "gAntenna2": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.75": {
+              "vector": [
+                0,
+                0,
+                15
+              ]
+            },
+            "1.5": {
+              "vector": [
+                14.51987,
+                -3.93866,
+                14.92532
+              ]
+            },
+            "2.25": {
+              "vector": [
+                -14.57565,
+                3.74271,
+                14.09475
+              ]
+            },
+            "3.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.0": {
+          "effect": "terminal_working"
+        }
+      }
+    }
+  },
+  "azurelib_format_version": 2
+}

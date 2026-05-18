@@ -1,0 +1,8 @@
+{
+  "block.dropship_transport.launch_terminal": "Launch Terminal",
+  "item.dropship_transport.launch_terminal": "Launch Terminal",
+  "subtitles.dropship_transport.terminal_activate": "Launch terminal activates",
+  "subtitles.dropship_transport.terminal_deactivate": "Launch terminal deactivates",
+  "itemGroup.dropship_transport": "Dropship Transport",
+  "subtitles.dropship_transport.terminal_working": "Launch terminal working"
+}

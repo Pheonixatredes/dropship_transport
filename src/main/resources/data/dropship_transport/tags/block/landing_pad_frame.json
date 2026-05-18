@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "avp_human:chiseled_steel", "required": false },
+    { "id": "avp_human:steel_column", "required": false },
+    "dropship_transport:debug_landing_pad"
+  ]
+}

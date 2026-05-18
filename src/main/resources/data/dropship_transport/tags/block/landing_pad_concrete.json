@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#avp_human:industrial_concrete", "required": false },
+    { "id": "avp_human:white_industrial_concrete", "required": false },
+    { "id": "avp_human:light_gray_industrial_concrete", "required": false },
+    { "id": "avp_human:gray_industrial_concrete", "required": false },
+    { "id": "avp_human:black_industrial_concrete", "required": false },
+    { "id": "avp_human:red_industrial_concrete", "required": false },
+    { "id": "avp_human:orange_industrial_concrete", "required": false },
+    { "id": "avp_human:yellow_industrial_concrete", "required": false },
+    { "id": "avp_human:green_industrial_concrete", "required": false },
+    { "id": "avp_human:lime_industrial_concrete", "required": false },
+    { "id": "avp_human:blue_industrial_concrete", "required": false },
+    { "id": "avp_human:light_blue_industrial_concrete", "required": false },
+    { "id": "avp_human:cyan_industrial_concrete", "required": false },
+    { "id": "avp_human:purple_industrial_concrete", "required": false },
+    { "id": "avp_human:magenta_industrial_concrete", "required": false },
+    { "id": "avp_human:pink_industrial_concrete", "required": false },
+    { "id": "avp_human:brown_industrial_concrete", "required": false },
+    "dropship_transport:debug_landing_pad"
+  ]
+}

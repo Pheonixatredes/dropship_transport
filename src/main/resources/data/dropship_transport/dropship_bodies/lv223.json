@@ -1,0 +1,13 @@
+{
+  "id": "dropship_transport:lv223",
+  "display_name": "LV-223",
+  "system": "dropship_transport:zeta_reticuli",
+  "type": "moon",
+  "parent": "dropship_transport:zeta_2_reticuli",
+  "dimension": "lv223:lv223",
+  "local_space_dimension": "dropship_transport:lv223_local_space",
+  "orbit_distance": 120,
+  "can_land": true,
+  "status": "visitable",
+  "required_mods": ["lv223", "avp_human"]
+}

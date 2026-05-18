@@ -1,0 +1,39 @@
+{
+  "terminal_activate": {
+    "subtitle": "subtitles.dropship_transport.terminal_activate",
+    "sounds": [
+      "dropship_transport:block/terminal_activate"
+    ]
+  },
+  "terminal_deactivate": {
+    "subtitle": "subtitles.dropship_transport.terminal_deactivate",
+    "sounds": [
+      "dropship_transport:block/terminal_deactivate"
+    ]
+  },
+  "console_mix": {
+    "sounds": [
+      {
+        "name": "dropship_transport:block/terminal_activate",
+        "stream": false
+      }
+    ]
+  },
+  "console_mix_reverse": {
+    "sounds": [
+      {
+        "name": "dropship_transport:block/terminal_deactivate",
+        "stream": false
+      }
+    ]
+  },
+  "terminal_working": {
+    "subtitle": "subtitles.dropship_transport.terminal_working",
+    "sounds": [
+      {
+        "name": "dropship_transport:block/terminal_working",
+        "stream": false
+      }
+    ]
+  }
+}

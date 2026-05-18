@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "dropship_transport:block/empty" },
+    "facing=east": { "model": "dropship_transport:block/empty", "y": 90 },
+    "facing=south": { "model": "dropship_transport:block/empty", "y": 180 },
+    "facing=west": { "model": "dropship_transport:block/empty", "y": 270 }
+  }
+}
